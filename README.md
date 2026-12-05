@@ -1,162 +1,98 @@
+
 # 🤖 Smart AI Chatbot
 
-An AI-powered chatbot built with **Python, Flask, and the Groq API**, featuring a modern chat interface designed for smooth and interactive conversations.
-
-The goal of this project is to build a practical AI application while learning about API integration, backend development, and modern web interfaces.
+An intelligent AI-powered chatbot built with Python that allows users to interact with an AI model through natural language conversations.
 
 ## ✨ Features
 
-- 💬 AI-powered conversations using the Groq API
-- 🎨 Modern, ChatGPT-style user interface
-- 🗂️ Conversation management
-- ⚡ Real-time chat requests
-- 📝 Markdown rendering for readable responses
-- 💻 Responsive web interface
-- 🔐 Environment-based API key configuration
-- 🐍 Python and Flask backend
+- 💬 Interactive AI-powered conversations
+- 🧠 Natural language understanding
+- ⚡ Real-time responses
+- 🔗 API integration
+- ⚙️ Configurable settings
+- 🐍 Built with Python
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Backend development |
-| Flask | Web application framework |
-| Groq API | AI model integration |
-| HTML & CSS | User interface and styling |
-| JavaScript | Chat interactions |
-| Git & GitHub | Version control |
+- Python
+- OpenAI-compatible API
+- Environment Variables
+- Git & GitHub
 
 ## 📁 Project Structure
 
 ```text
 Smart-AI-Chatbot/
-├── app/
-│   ├── services/
-│   ├── static/
-│   └── templates/
-├── docs/
-├── instance/
-├── scripts/
-├── tests/
-├── .env.example
-├── .gitignore
+│
 ├── config.py
 ├── requirements.txt
-├── run.py
-└── README.md
+├── .env
+├── .gitignore
+└── main.py
 ```
 
-*Note: The exact contents of the `app` folder may vary depending on your implementation.*
+*Note: Update the structure above to match your actual project files.*
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/aseemraheem/Smart-AI-Chatbot.git
+```
+
+### 2. Navigate to the Project
+
+```bash
 cd Smart-AI-Chatbot
 ```
 
-### 2. Create a virtual environment
-
-On Windows:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-If PowerShell blocks activation, you can use Command Prompt and run:
-
-```bat
-.venv\Scripts\activate.bat
-```
-
-### 3. Install dependencies
+### 3. Create a Virtual Environment
 
 ```bash
-python -m pip install -r requirements.txt
+python -m venv .venv
 ```
 
-### 4. Configure environment variables
+### 4. Activate Environment (Windows)
 
-Copy the example environment file:
-
-```powershell
-Copy-Item .env.example .env
+```bash
+.venv\Scripts\activate
 ```
 
-Open `.env` and configure your Groq API credentials:
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Configure API Key
+
+Create a `.env` file and add your API key:
 
 ```env
-OPENAI_API_KEY=your_groq_api_key
-OPENAI_BASE_URL=https://api.groq.com/openai/v1
-OPENAI_MODEL=openai/gpt-oss-20b
+OPENAI_API_KEY=your_api_key_here
 ```
 
-Replace `your_groq_api_key` with your own API key. Make sure the model ID is available to your account.
+Never upload your actual API key to GitHub.
 
-**Security:** Never upload your `.env` file or share your API key publicly.
-
-### 5. Run the application
+### 7. Run the Project
 
 ```bash
-python run.py
+python main.py
 ```
 
-Open the local URL shown in your terminal, usually:
+## 🎯 Project Goal
 
-```text
-http://127.0.0.1:5000
-```
+The goal of this project is to explore AI integration, Python development, API communication, and intelligent conversational systems through practical implementation.
 
-## 🔑 API Configuration
-
-This project uses the Groq API through an OpenAI-compatible interface. You need a Groq API key to generate AI responses.
-
-Get your API key from [GroqCloud Console](https://console.groq.com/).
-
-Free-tier usage is subject to the provider's current limits and availability.
-
-## 📸 Screenshots
-
-Add screenshots of your chatbot interface here after uploading them to the repository.
-
-For example:
-
-```markdown
-![Chatbot Interface](docs/screenshots/chatbot.png)
-```
-
-## 🎯 Learning Goals
-
-This project helps me develop practical experience with:
-
-- Python application development
-- REST API integration
-- Flask backend development
-- Frontend and backend communication
-- Environment variables and API key security
-- Git and GitHub workflows
-
-## 🔮 Future Improvements
-
-- Streaming AI responses
-- Chat history persistence
-- Conversation search
-- Customizable chatbot settings
-- Improved error handling
-- Additional AI model providers
-
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **Aseem Raheem**
 
-Computer Science Student | Python & Web Development | AI Enthusiast
+Computer Science Student | AI & Python Enthusiast
 
 - GitHub: [@aseemraheem](https://github.com/aseemraheem)
-- Portfolio: [aseemraheem.github.io](https://aseemraheem.github.io)
 
-## 📄 License
+## 📜 License
 
-This project is available for learning and educational purposes. A license can be added to clarify reuse and distribution permissions.
+This project is open-source and available under the MIT License.
