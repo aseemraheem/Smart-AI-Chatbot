@@ -99,3 +99,9 @@ This project is open-source and available under the MIT License.
 
 ## Project Updates
 This project is continuously improving.
+
+## Future Improvements
+
+- Improve chatbot response handling.
+- Add more conversation features.
+- Enhance error handling.
