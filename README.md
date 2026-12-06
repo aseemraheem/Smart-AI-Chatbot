@@ -96,3 +96,6 @@ Computer Science Student | AI & Python Enthusiast
 ## 📜 License
 
 This project is open-source and available under the MIT License.
+
+## Project Updates
+This project is continuously improving.
